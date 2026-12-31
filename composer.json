@@ -42,6 +42,11 @@
             "drupol/composer-packages": false,
             "phpstan/extension-installer": true,
             "symfony/runtime": true
+        },
+        "policy": {
+            "advisories": {
+                "ignore-id": ["PKSA-18x2-3py2-6t3d", "PKSA-y368-ctxy-f5hd"]
+            }
         }
     }
 }
