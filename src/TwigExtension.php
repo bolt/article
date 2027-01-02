@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Bolt\Article;
 
 use Bolt\Common\Json;
+use Override;
 use Symfony\Component\Filesystem\Path;
 use Twig\Extension\AbstractExtension;
 use Twig\TwigFunction;
@@ -16,6 +17,7 @@ class TwigExtension extends AbstractExtension
     ) {
     }
 
+    #[Override]
     public function getFunctions(): array
     {
         $safe = [

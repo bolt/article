@@ -18,7 +18,7 @@ use Symfony\Contracts\Cache\ItemInterface;
 
 class ArticleConfig
 {
-    private const CACHE_DURATION = 1800; // 30 minutes
+    private const int CACHE_DURATION = 1800; // 30 minutes
 
     /** @var array<string, null|bool|string|array<string, array<string, bool|string>|string>> */
     private ?array $config = null;

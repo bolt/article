@@ -8,6 +8,7 @@ use Bolt\Widget\BaseWidget;
 use Bolt\Widget\Injector\RequestZone;
 use Bolt\Widget\Injector\Target;
 use Bolt\Widget\TwigAwareInterface;
+use Override;
 use Symfony\Component\HttpFoundation\Request;
 
 class ArticleInjectorWidget extends BaseWidget implements TwigAwareInterface
@@ -25,6 +26,7 @@ class ArticleInjectorWidget extends BaseWidget implements TwigAwareInterface
     /**
      * @phpstan-ignore missingType.iterableValue (not used here)
      */
+    #[Override]
     public function run(array $params = []): ?string
     {
         $request = $this->getExtension()->getRequest();
